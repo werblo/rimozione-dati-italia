@@ -96,6 +96,8 @@ Escludi Registro Imprese, atti pubblici e contatti aziendali che l'utente vuole 
 - Controlla se il destinatario chiede un documento o un codice cliente, e **dillo all'utente insieme alla richiesta di ok**, non dopo la risposta.
 - Una email per destinatario, senza CC o CCN. Mai una seconda "prima richiesta" allo stesso: controlla registro e posta inviata.
 - Non fare richieste a tappeto ad aziende senza alcun indizio che trattino dati dell'utente, a parte i gruppi A e B.
+- **Moduli web:** compilali tu e lascia l'invio all'utente, che completa CAPTCHA e SMS.
+- **Dopo ogni invio controlla subito la posta**, da solo, e di nuovo quando l'utente scrive "inviato" o torna nella chat. Leggi le conversazioni intere: la risposta vera può seguire quella automatica di pochi minuti.
 - Aggiorna il registro dopo ogni gruppo.
 - Dopo il primo invio crea il **controllo settimanale**, predefinito, salvo che l'utente lo escluda: `references/registro-e-scadenze.md`.
 

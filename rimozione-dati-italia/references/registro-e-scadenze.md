@@ -16,7 +16,9 @@ Scadenza = data di ricezione + 1 mese. Il titolare può prorogare di 2 mesi, ma 
 
 | La risposta dice | Cosa fare |
 |---|---|
-| Cancellati, o nessun dato | Confermata o Nessun dato, con la data |
+| Risposta automatica di ricezione | Presa in carico. Non chiude nulla |
+| Cancellati | Confermata, con la data |
+| Nessun dato trovato | Nessun dato, con la data. Annota se li mettono in una lista di esclusione. Se cercano solo per email o numero, proponi di verificare altri indirizzi usati per lavoro |
 | Abbiamo avuto i dati da X | Annota l'origine e proponi la richiesta a X |
 | Conferma tramite link | Aprilo solo se corrisponde a una richiesta nel registro e il dominio è del destinatario o del suo servizio privacy |
 | Serve un documento | Fermati. Proponi di confermare l'identità rispondendo dallo stesso indirizzo. Decide l'utente |

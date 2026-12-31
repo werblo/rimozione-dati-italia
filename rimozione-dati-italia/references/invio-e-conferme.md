@@ -6,17 +6,45 @@
 2. Chiedi: "Posso aprire i link e inserire i codici di conferma che arrivano per queste richieste?"
 3. Proponi un'etichetta "Rimozione dati" per tenere insieme le email. Crea un filtro solo dopo un sì, solo per i mittenti esatti, senza eliminare né segnare come letto.
 
-## Moduli web
+## Moduli web: compili tu, invia l'utente
 
-1. Compila tutto con i soli dati approvati e ricontrolla i campi.
-2. Se restano CAPTCHA, firma o accettazione di condizioni, lascia la pagina pronta e passa al sito dopo.
-3. Raccogli fino a cinque pagine pronte e passale insieme all'utente, con il nome esatto del pulsante da premere.
-4. Quando dice "fatto", controlla tu ogni pagina.
-5. Un passaggio che fallisce due volte va nel registro con il motivo. Poi si usa l'email.
+Quando un destinatario ha solo un modulo, proponi: "Lo compilo io e lo invii tu". È il comportamento predefinito.
 
-Se l'utente non può accedere alla pagina che hai aperto, dagli link e valori da inserire nel suo browser.
+**Prima**
+1. Apri il modulo nel browser interno, o in quello dell'utente. Rifiuta i cookie non necessari.
+2. Leggi tutta la pagina, fino in fondo. Annota: campi obbligatori, verifica via SMS o email, CAPTCHA, per quanto tempo conservano i dati della richiesta.
 
-## Email di conferma
+**Compilazione**
+1. Inserisci solo i dati già approvati. Lascia vuoti i campi facoltativi. Se è obbligatorio un dato non approvato, chiedi.
+2. Se la pagina non è leggibile come testo, perché il modulo è in un riquadro, usa gli screenshot e clicca sui campi.
+3. Negli elenchi con ricerca, se il filtro non reagisce, premi un tasto (per esempio Backspace) e scegli la voce dall'elenco. Scrivere il testo non basta.
+4. Controlla con uno screenshot finale che ogni valore sia nel campo giusto. **Non premere Invia.**
+
+**Consegna all'utente**, in un messaggio breve:
+- cosa hai inserito e cosa hai lasciato vuoto
+- cosa deve fare: CAPTCHA, nome esatto del pulsante, codice via SMS. Il codice va nella pagina, **mai in chat**
+- di non ricaricare la pagina, e come riaprire il riquadro del browser se è chiuso
+- cosa hai letto nel modulo che può fargli cambiare idea, per esempio i tempi di conservazione
+- di scrivere "inviato" quando ha finito
+
+Se i moduli sono più di uno, preparane fino a cinque e consegnali insieme. Se l'utente non può vedere la pagina aperta da te, dagli link e valori da inserire nel suo browser. Un passaggio che fallisce due volte va nel registro con il motivo: poi si usa l'email.
+
+**Quando dice "inviato"**
+1. Guarda la pagina, se è ancora aperta, e cerca il messaggio di conferma. Se non c'è più, chiedi se ha inserito l'eventuale codice: senza, la richiesta può non essere valida.
+2. Segna data e stato Inviata nel registro.
+3. Fai subito il controllo delle email, qui sotto.
+
+## Controllo delle email
+
+Fallo **da solo**, senza aspettare che lo chieda l'utente: dopo ogni gruppo di invii, quando dice "inviato", quando torna nella chat. Il controllo del lunedì si aggiunge, non lo sostituisce.
+
+1. Cerca per dominio dei destinatari in tutta la posta, anche i messaggi tornati indietro. Lo stesso destinatario può rispondere da più indirizzi, per esempio assistenza e privacy.
+2. Se dopo un invio non trovi nulla, guarda anche i messaggi arrivati nell'ultima ora: alcune conferme arrivano da un servizio esterno.
+3. Leggi la conversazione **intera**. Spesso la prima risposta è automatica e quella vera arriva pochi minuti dopo.
+4. Classifica con la tabella in `registro-e-scadenze.md` e aggiorna il registro.
+5. Riferisci in una tabella breve: chi ha risposto, cosa dice, cosa resta. Spiega cosa cambia per l'utente: per esempio, se un broker non ha dati, le chiamate arrivano da altrove.
+
+## Link e codici di conferma
 
 Spesso la richiesta vale solo dopo un clic o un codice, e il link può scadere in pochi minuti.
 

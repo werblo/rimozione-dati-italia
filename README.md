@@ -18,7 +18,7 @@ Dopo il primo invio, un controllo automatico ogni lunedì legge le risposte, agg
 2. Caricala tra le skill nelle impostazioni di Claude.
 3. Scrivi: *"Voglio togliere i miei dati"*.
 
-Claude chiede cosa vuoi togliere, cerca, prepara le richieste, le invia dopo il tuo ok e tiene il registro delle scadenze.
+Claude chiede cosa vuoi togliere, cerca, prepara le richieste e le invia dopo il tuo ok. I moduli web li compila lui e li invii tu. Poi controlla le risposte nella posta e tiene il registro delle scadenze.
 
 | Serve | Per cosa | Se manca |
 |---|---|---|
@@ -42,7 +42,7 @@ La skill non contiene dati personali e non invia nulla agli autori. I tuoi dati 
 
 ## Stato
 
-Provati su un caso reale: domande iniziali, ricerche, controllo dei contatti, testi, invio, registro. Da provare: link di conferma, moduli web, controllo settimanale, solleciti.
+Provati su un caso reale: domande iniziali, ricerche, controllo dei contatti, testi, invio, compilazione di un modulo, lettura delle risposte, registro. Da provare: link di conferma, controllo settimanale, solleciti.
 
 ## Contribuire
 
