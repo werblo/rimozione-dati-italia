@@ -51,7 +51,7 @@ Non chiedere codice fiscale né documenti. Salta quello che sai già.
 
 Se l'elenco dei fornitori è incompleto, parti con quelli noti e segna gli altri come mancanti nel registro.
 
-**Poi mostra il piano in poche righe:** cosa farai tu, cosa toccherà all'utente, cosa non si può ottenere. Quindi parti, senza aspettare un altro via libera per ricerche e bozze. Per inviare serve l'ok della regola 2.
+**Poi mostra il piano in poche righe:** cosa farai tu, cosa toccherà all'utente, cosa non si può ottenere, e il controllo automatico delle risposte ogni lunedì mattina. Quindi parti, senza aspettare un altro via libera per ricerche e bozze. Per inviare serve l'ok della regola 2.
 
 **Se esiste già un registro**, riparti da lì: prima risposte e conferme arrivate, poi scadenze, poi richieste nuove.
 
@@ -59,7 +59,7 @@ Se l'elenco dei fornitori è incompleto, parti con quelli noti e segna gli altri
 
 Leggi `references/telefonate.md`. In breve:
 1. Iscrizione o rinnovo al Registro delle Opposizioni
-2. Revoca dei consensi marketing ai fornitori con contratto attivo o in chiusura, che il Registro non copre
+2. Revoca dei consensi marketing ai fornitori con contratto attivo o in chiusura, che il Registro non copre. Spiega subito che **il contratto resta**: si tolgono solo pubblicità e cessione dei dati
 3. Uscita dagli elenchi telefonici tramite l'operatore
 4. Richieste ai broker che vendono numeri: gruppo A di `references/destinatari.md`
 5. Diario delle chiamate, per risalire a chi ha fornito il numero
@@ -97,7 +97,8 @@ Escludi Registro Imprese, atti pubblici e contatti aziendali che l'utente vuole 
 - Una email per destinatario, senza CC o CCN. Mai una seconda "prima richiesta" allo stesso: controlla registro e posta inviata.
 - Non fare richieste a tappeto ad aziende senza alcun indizio che trattino dati dell'utente, a parte i gruppi A e B.
 - Aggiorna il registro dopo ogni gruppo.
+- Dopo il primo invio crea il **controllo settimanale**, predefinito, salvo che l'utente lo escluda: `references/registro-e-scadenze.md`.
 
 ## Resoconto
 
-Chiudi con: confermate, inviate in attesa, cosa tocca all'utente, prossima scadenza. Proponi un giro completo ogni 6 mesi.
+Chiudi con: confermate, inviate in attesa, cosa tocca all'utente, prossima scadenza, giorno del controllo automatico. Proponi un giro completo ogni 6 mesi.

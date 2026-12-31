@@ -10,6 +10,8 @@ Skill per Claude che aiuta chi vive in Italia a ridurre telefonate commerciali, 
 
 Le email partono solo dopo l'ok dell'utente su testo e destinatari.
 
+Dopo il primo invio, un controllo automatico ogni lunedì legge le risposte, aggiorna il registro e avvisa delle scadenze. Non invia nulla e si può escludere o fermare in qualsiasi momento.
+
 ## Uso
 
 1. Scarica `rimozione-dati-italia.skill`.
@@ -40,7 +42,7 @@ La skill non contiene dati personali e non invia nulla agli autori. I tuoi dati 
 
 ## Stato
 
-Provate su un caso reale: domande iniziali, ricerche, controllo dei contatti, preparazione dei testi. Da provare: invio, link di conferma, moduli web, registro e scadenze.
+Provati su un caso reale: domande iniziali, ricerche, controllo dei contatti, testi, invio, registro. Da provare: link di conferma, moduli web, controllo settimanale, solleciti.
 
 ## Contribuire
 

@@ -21,7 +21,9 @@ Servono almeno due indizi concordi: comune o provincia, lavoro, azienda, numero 
 
 ## PagineBianche
 
-La lettura diretta della pagina può fallire: apri https://www.paginebianche.it nel browser.
+La lettura diretta e il browser cloud possono essere rifiutati. Usa il browser interno o quello dell'utente.
+
+**Via rapida:** apri `https://www.paginebianche.it/persone?qs=NOME%20COGNOME&dv=COMUNE`, prima con il comune e poi con il capoluogo. Se non funziona, dalla pagina iniziale:
 
 1. Rifiuta i cookie con "Continua senza accettare".
 2. Scegli **"Privati" prima di scrivere**: cambiare scheda svuota il campo del nome.

@@ -2,7 +2,7 @@
 
 ## Prima del primo invio, una volta sola
 
-1. Mostra testo e lista dei destinatari, e ottieni il sì.
+1. Mostra testo e lista dei destinatari, ricorda il controllo settimanale predefinito, e ottieni il sì.
 2. Chiedi: "Posso aprire i link e inserire i codici di conferma che arrivano per queste richieste?"
 3. Proponi un'etichetta "Rimozione dati" per tenere insieme le email. Crea un filtro solo dopo un sì, solo per i mittenti esatti, senza eliminare né segnare come letto.
 

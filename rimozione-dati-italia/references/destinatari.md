@@ -9,11 +9,13 @@ Contatti soprattutto professionali: priorità alta per chi ha un'attività o un 
 | Destinatario | Canale | Note |
 |---|---|---|
 | Apollo.io | privacy@apollo.io, https://www.apollo.io/company/privacy-center, https://www.apollo.io/privacy-policy/remove | DPO: dpo@apollo.io. Rappresentante UE: apollo@lionheartsquared.eu |
-| Lusha | https://www.lusha.com/privacy-center/request-removal/ | Accesso: https://www.lusha.com/privacy-center/request-access-data/. Nessuna email leggibile nell'informativa: usare i moduli. Conferma via email |
+| Lusha | https://www.lusha.com/privacy-center/request-removal/ | Accesso: https://www.lusha.com/privacy-center/request-access-data/. Il modulo di accesso verifica il cellulare con un **SMS**: lo completa l'utente. Privacy@lusha.com è indicata solo per i clienti |
 | Kaspr | privacy@kaspr.io, https://kaspr.privacy.saymine.io/kaspr | |
 | Cognism | privacy@cognism.com, https://cognism.privacy.saymine.io/cognism | Informativa in italiano |
 | RocketReach | Accesso: privacy@rocketreach.co. Cancellazione: https://rocketreach.co/remove-profile | Prima l'accesso, poi il modulo |
 | Kompass | dpo@kompass.com | Elenco aziende: escludere se la scheda aziendale è voluta |
+
+Apollo e Kaspr rispondono subito in automatico e propongono i loro moduli. La richiesta via email resta valida: il modulo di rimozione cancella il profilo, quindi usalo dopo la risposta sull'origine dei dati, o subito se all'utente interessa solo sparire.
 
 Fai prima la richiesta di accesso, poi la cancellazione: a dati cancellati l'origine può non essere più ricostruibile. Il testo in `testi-email.md` chiede già le due cose in quest'ordine. Dove c'è solo il modulo, usa prima quello di accesso.
 
