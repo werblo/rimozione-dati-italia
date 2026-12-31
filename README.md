@@ -2,6 +2,38 @@
 
 Skill per Claude che aiuta chi vive in Italia a ridurre telefonate commerciali, dati visibili online e spam, con strumenti gratuiti: Registro delle Opposizioni, richieste GDPR, rimozione da Google e reclamo al Garante.
 
+> **In English:** a free Claude skill that helps people in Italy cut telemarketing calls, exposed personal data and spam, using the national opt-out registry, GDPR requests and complaints to the Italian data protection authority. The skill and its templates are in Italian; requests to foreign data brokers are sent in English.
+
+**[Scarica la skill](https://github.com/werblo/rimozione-dati-italia/raw/main/rimozione-dati-italia.skill)** · [Come si usa](#uso) · [Non hai Claude?](#senza-claude)
+
+## Esempio
+
+Conversazione abbreviata, con persona e fornitore inventati.
+
+> **Tu:** Voglio togliere i miei dati
+>
+> **Claude:** Cosa vuoi togliere? Telefonate, dati visibili online, email o tutto?
+>
+> **Tu:** Telefonate
+>
+> **Claude:** Che tipo di chiamate ricevi?
+>
+> **Tu:** Luce e gas, quasi ogni giorno
+>
+> **Claude:** Allora partiamo dal Registro delle Opposizioni e dai tuoi fornitori. I broker in questo caso incidono poco. Nella posta ho trovato un contratto con Energia Esempio. Ecco il piano:
+>
+> | Cosa | Chi |
+> |---|---|
+> | Iscrizione al Registro delle Opposizioni | Tu, con una telefonata dal tuo numero |
+> | Revoca del marketing a Energia Esempio | Io, dopo il tuo ok |
+> | Diario delle chiamate | Tu segni, io preparo le richieste |
+>
+> Il contratto resta attivo: si ferma solo la pubblicità. Questo è il testo per Energia Esempio [...]. Lo invio?
+>
+> **Tu:** Sì
+>
+> **Claude:** Inviata. Hanno un mese per rispondere. Ho segnato la scadenza nel registro e controllo la posta ogni lunedì.
+
 ## Come funziona
 
 1. **Telefonate:** Registro delle Opposizioni, revoca dei consensi ai fornitori, uscita dagli elenchi, diario per risalire a chi ha venduto il numero.
@@ -25,6 +57,14 @@ Claude chiede cosa vuoi togliere e che tipo di chiamate ricevi, poi parte da que
 | App Claude con skill attive | Tutto | |
 | Connettore email (es. Gmail) | Inviare e leggere le risposte | Claude prepara i testi da copiare |
 | Browser interno di Claude o Chrome | Moduli web | Claude dà link e valori da inserire |
+
+## Senza Claude
+
+I testi e le istruzioni si possono usare anche a mano:
+
+- [Fermare le telefonate](rimozione-dati-italia/references/telefonate.md): Registro delle Opposizioni, fornitori, elenchi
+- [Testi delle email](rimozione-dati-italia/references/testi-email.md): da copiare e completare
+- [A chi scrivere](rimozione-dati-italia/references/destinatari.md): contatti privacy
 
 ## Cosa resta a te
 
