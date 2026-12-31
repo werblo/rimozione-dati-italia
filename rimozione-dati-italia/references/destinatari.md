@@ -8,11 +8,11 @@ Contatti soprattutto professionali: priorità alta per chi ha un'attività o un 
 
 | Destinatario | Canale | Note |
 |---|---|---|
-| Apollo.io | privacy@apollo.io, https://www.apollo.io/privacy-policy/remove | Rappresentante UE: apollo@lionheartsquared.eu |
-| Lusha | https://www.lusha.com/privacy-center/request-removal/ | Accesso: https://www.lusha.com/privacy-center/request-access-data/. Conferma via email |
+| Apollo.io | privacy@apollo.io, https://www.apollo.io/company/privacy-center, https://www.apollo.io/privacy-policy/remove | DPO: dpo@apollo.io. Rappresentante UE: apollo@lionheartsquared.eu |
+| Lusha | https://www.lusha.com/privacy-center/request-removal/ | Accesso: https://www.lusha.com/privacy-center/request-access-data/. Nessuna email leggibile nell'informativa: usare i moduli. Conferma via email |
 | Kaspr | privacy@kaspr.io, https://kaspr.privacy.saymine.io/kaspr | |
-| Cognism | privacy@cognism.com | Informativa in italiano |
-| RocketReach | privacy@rocketreach.co, https://rocketreach.co/remove-profile | |
+| Cognism | privacy@cognism.com, https://cognism.privacy.saymine.io/cognism | Informativa in italiano |
+| RocketReach | Accesso: privacy@rocketreach.co. Cancellazione: https://rocketreach.co/remove-profile | Prima l'accesso, poi il modulo |
 | Kompass | dpo@kompass.com | Elenco aziende: escludere se la scheda aziendale è voluta |
 
 Fai prima la richiesta di accesso, poi la cancellazione: a dati cancellati l'origine può non essere più ricostruibile. Il testo in `testi-email.md` chiede già le due cose in quest'ordine. Dove c'è solo il modulo, usa prima quello di accesso.
@@ -26,6 +26,23 @@ Fai prima la richiesta di accesso, poi la cancellazione: a dati cancellati l'ori
 | Truecaller | https://www.truecaller.com/unlisting | CAPTCHA all'utente |
 | Sync.ME | https://sync.me/unsubscribe/, privacy@sync.me | Contatto dalla lista cvs0, da verificare |
 | GetContact | https://getcontact.com/en/unlist | Procedura non verificata |
+
+## Fornitori
+
+Solo quelli di cui l'utente è o è stato cliente. L'elenco è un esempio: per gli altri, prendi il contatto dall'informativa.
+
+| Fornitore | Canale | Note |
+|---|---|---|
+| A2A Energia | dpo.privacy@a2a.eu | |
+| Dimensione | Revoca dei consensi: assistenza@dimensione.com. Altri diritti: guido.palladino.dpo@gmail.com | Per gli altri diritti il sito propone un modello e chiede **copia di un documento**: https://www.dimensione.com/informativa-privacy.php |
+| Fastweb | privacy@fastweb.it, DPO dpo@fastweb.it | |
+| Iliad | privacy@it.iliad.com, DPO dpo@it.iliad.com | Chiede di **identificarsi**: basta lo user login, in alternativa copia di un documento |
+| Octopus Energy Italia | ciao@octopusenergy.it, DPO dpooeit@octopusenergy.it | Per i diritti l'informativa indica il primo. Con il consenso, può comunicare i dati ad altre aziende dell'energia per marketing: chiedere a chi |
+| TIM (privati) | dpo.clienticonsumer.tim@telecomitalia.it | Letto in un'informativa specifica: verificare quella generale |
+
+**Indirizzi Gmail o simili:** di norma sono un segnale di allarme. Vanno bene se compaiono sul sito ufficiale dell'azienda, aperto da te, come per Dimensione. Mai se arrivano solo da una email o da un altro sito.
+
+**Documento richiesto:** avvisa l'utente prima dell'invio. Proponi in quest'ordine: codice cliente, conferma dallo stesso indirizzo email, documento solo se insistono e l'utente accetta. In quel caso consiglia una copia con i dati non necessari coperti e la scritta "solo per richiesta privacy". Lo invia lui.
 
 ## Gruppo C. Solo con un indizio concreto
 

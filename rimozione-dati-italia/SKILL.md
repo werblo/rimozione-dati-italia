@@ -20,7 +20,7 @@ L'utente lancia la skill, dice cosa vuole togliere, approva i testi. Al resto pe
 
 ## Strumenti
 
-- **Browser:** usa quello preferito dall'utente. Il browser interno di Claude va bene, Chrome non è necessario. Se un sito lo rifiuta, dai il link e i valori da inserire: l'utente completa nel suo browser.
+- **Browser:** serve anche per le ricerche: la ricerca web integrata può ignorare le virgolette e molte informative si aprono solo da lì. Usa quello preferito dall'utente. Il browser interno di Claude va bene, Chrome non è necessario. Se un sito lo rifiuta, dai il link e i valori da inserire: l'utente completa nel suo browser.
 - **Email:** connettore Gmail o equivalente. Se manca, prepara i testi da copiare.
 - **Registro:** un foglio, vedi `references/registro-e-scadenze.md`.
 
@@ -35,14 +35,21 @@ L'utente lancia la skill, dice cosa vuole togliere, approva i testi. Al resto pe
 | Email indesiderate | Passo 3 |
 | Tutto | Passi 1, 2, 3 in quest'ordine |
 
-**Seconda domanda, in un solo messaggio, solo i dati che servono alla scelta:**
+**Se c'è un connettore email, prima di fare altre domande cerca nella posta:** fornitori attivi, iscrizione al Registro delle Opposizioni, richieste privacy già inviate e risposte non viste. Dillo all'utente prima di farlo.
+
+- Ricerche strette: per mittente o dominio (fornitore, `registrodelleopposizioni.it`), con un periodo.
+- Mai ricerche generiche come "dati personali" o "privacy": tirano fuori email che non c'entrano, anche di banca o salute. Se capitano, non aprirle e non citarle.
+
+**Seconda domanda, in un solo messaggio, solo i dati che servono e che non hai trovato:**
 
 - Sempre: nome e cognome, email da cui inviare
-- Telefonate: numeri da proteggere e operatore, iscrizione al Registro delle Opposizioni (sì/no, da quando), fornitori attivi
+- Telefonate: numeri da proteggere e operatore, iscrizione al Registro delle Opposizioni (sì, no, "mi sembra"; da quando), fornitori attivi o in disdetta
 - Dati online: città, eventuali altri nomi o vecchi indirizzi da cercare
 - Se ha un'attività: quali contatti sono volutamente pubblici e vanno esclusi
 
 Non chiedere codice fiscale né documenti. Salta quello che sai già.
+
+Se l'elenco dei fornitori è incompleto, parti con quelli noti e segna gli altri come mancanti nel registro.
 
 **Poi mostra il piano in poche righe:** cosa farai tu, cosa toccherà all'utente, cosa non si può ottenere. Quindi parti, senza aspettare un altro via libera per ricerche e bozze. Per inviare serve l'ok della regola 2.
 
@@ -52,16 +59,22 @@ Non chiedere codice fiscale né documenti. Salta quello che sai già.
 
 Leggi `references/telefonate.md`. In breve:
 1. Iscrizione o rinnovo al Registro delle Opposizioni
-2. Revoca dei consensi marketing ai fornitori con contratto attivo, che il Registro non copre
+2. Revoca dei consensi marketing ai fornitori con contratto attivo o in chiusura, che il Registro non copre
 3. Uscita dagli elenchi telefonici tramite l'operatore
 4. Richieste ai broker che vendono numeri: gruppo A di `references/destinatari.md`
 5. Diario delle chiamate, per risalire a chi ha fornito il numero
 
 ## Passo 2. Dati visibili
 
-1. Cerca nome + città, numero ed email tra virgolette. Controlla anche PagineBianche.
-2. Classifica: **trovato** (pagina aperta), **possibile** (solo anteprima o omonimo), **non trovato**, **non verificabile**. Non chiamare "non trovato" un sito che non si è aperto.
-3. Mostra una tabella: sito, cosa si vede, link, come si rimuove.
+1. Leggi `references/ricerca-online.md` e cerca dal browser, con Google e DuckDuckGo.
+2. Classifica ogni risultato:
+   - **Trovato:** pagina aperta, è l'utente
+   - **Profilo dell'utente:** lo gestisce lui (LinkedIn, Instagram, Facebook). Nessuna richiesta: indica quali impostazioni cambiare
+   - **Possibile:** solo anteprima, o identità incerta
+   - **Omonimo:** scartato, con il motivo
+   - **Non trovato**
+   - **Non verificabile:** la pagina non si è aperta
+3. Mostra una tabella breve: sito, cosa si vede, link, come si rimuove.
 4. Scrivi al sito, poi a Google. Prima il sito: togliere il risultato da Google non cancella la pagina.
 5. Google: fai attivare all'utente "Risultati su di te", https://myactivity.google.com/results-about-you
 
@@ -78,7 +91,9 @@ Escludi Registro Imprese, atti pubblici e contatti aziendali che l'utente vuole 
 
 - Leggi `references/invio-e-conferme.md` prima del primo invio.
 - Testi in `references/testi-email.md`, destinatari in `references/destinatari.md`.
-- Prima di inviare apri l'informativa del destinatario e controlla che il contatto sia ancora quello. Se è cambiato vale la pagina.
+- **Due messaggi separati.** Prima i risultati in breve. Poi testi e destinatari, con la richiesta di ok. Se il testo è uguale per più destinatari, mostralo una volta sola.
+- Prima di inviare apri l'informativa del destinatario, dal browser se la lettura diretta fallisce, e controlla che il contatto sia ancora quello. Se è cambiato vale la pagina.
+- Controlla se il destinatario chiede un documento o un codice cliente, e **dillo all'utente insieme alla richiesta di ok**, non dopo la risposta.
 - Una email per destinatario, senza CC o CCN. Mai una seconda "prima richiesta" allo stesso: controlla registro e posta inviata.
 - Non fare richieste a tappeto ad aziende senza alcun indizio che trattino dati dell'utente, a parte i gruppi A e B.
 - Aggiorna il registro dopo ogni gruppo.

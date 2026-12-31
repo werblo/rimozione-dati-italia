@@ -8,21 +8,27 @@
 - Annulla i consensi al telemarketing dati prima, compresa la cessione a terzi.
 - **Non copre** i consensi dati dopo l'iscrizione, né i fornitori con contratto attivo o cessato da non più di 30 giorni.
 - Se l'utente è già iscritto, proponi il **rinnovo**, che azzera anche i consensi dati nel frattempo.
+- Se risponde "mi sembra di sì", cerca la conferma nella posta. Senza una data certa proponi subito il rinnovo, senza altre verifiche: la nuova data serve anche per i reclami.
 
 L'iscrizione la completa l'utente.
 
-## 2. Fornitori con contratto attivo
+## 2. Fornitori con contratto attivo o in chiusura
 
 Chiedi quali ha: telefono, internet, luce, gas, assicurazione, banca. Per ciascuno:
 1. Area clienti, sezione privacy o consensi: togliere marketing, profilazione, cessione a terzi.
-2. Se manca, testo "Revoca al fornitore" al contatto privacy dell'informativa.
+2. Se manca, testo "Revoca al fornitore" al contatto in `destinatari.md`, gruppo Fornitori, o nell'informativa.
+
+**Contratto in disdetta:** scrivi comunque. Il Registro non copre quel fornitore fino a 30 giorni dopo la fine.
+- Annota nel registro la data di chiusura e quella dei 30 giorni successivi.
+- Tieni la richiesta privacy separata dalla disdetta: email diversa, oggetto diverso.
+- Non chiedere la cancellazione di tutto finché ci sono fatture, rimborsi o apparati da restituire: chiedi lo stop al marketing.
 
 Dopo ogni cambio di fornitore ricontrolla i consensi: spesso sono preselezionati o proposti a voce.
 
 ## 3. Elenchi telefonici
 
 PagineBianche e gli altri elenchi prendono i dati dal DBU, il database comune. Solo l'**operatore telefonico** può modificarlo.
-1. Cerca il numero e il nome su https://www.paginebianche.it
+1. Cerca su https://www.paginebianche.it come spiegato in `ricerca-online.md`
 2. Se compare, testo "Uscita dal DBU" all'operatore. Molti hanno anche un modulo "elenchi telefonici".
 3. Per una scheda creata direttamente su PagineBianche: info@italiaonline.it
 4. Ricontrolla dopo 30 giorni. Sparire solo da PagineBianche non basta: verifica un secondo elenco.

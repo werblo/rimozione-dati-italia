@@ -17,7 +17,7 @@ Compila tutti i campi prima di mostrarli. Togli le righe che non servono. Per de
 > 3. **Cancellazione (art. 17):** una volta fornito il riscontro al punto 1, cancellate i miei dati, conservando solo quanto serve a non ricontattarmi.
 > 4. **Comunicazione ai destinatari (art. 19):** informate della cancellazione chi ha ricevuto i dati da voi.
 >
-> Dati per identificarmi: [NOME], [EMAIL], [NUMERO]. Usateli solo per gestire questa richiesta.
+> Dati per identificarmi: [NOME], [EMAIL], [NUMERO]. Usateli solo per gestire questa richiesta. Se vi serve una conferma della mia identità, posso darla rispondendo da questo indirizzo.
 >
 > Attendo riscontro entro un mese dal ricevimento, come previsto dall'art. 12, par. 3.
 >
@@ -30,9 +30,11 @@ Compila tutti i campi prima di mostrarli. Togli le righe che non servono. Per de
 >
 > Buongiorno,
 >
-> sono vostro cliente. Revoco ogni consenso a marketing, profilazione e cessione dei miei dati a terzi, e mi oppongo al trattamento per marketing diretto (art. 21, par. 2 GDPR), con qualsiasi canale, partner e agenzie compresi. Restano valide le comunicazioni necessarie al contratto.
+> sono vostro cliente. Revoco ogni consenso a marketing, profilazione e cessione dei miei dati a terzi, e mi oppongo al trattamento per marketing diretto (art. 21, par. 2 GDPR), con qualsiasi canale, partner e agenzie compresi. Restano valide le comunicazioni necessarie al contratto e alla sua eventuale chiusura.
 >
 > Vi chiedo anche di indicarmi a quali soggetti avete comunicato i miei dati per finalità commerciali (art. 15).
+>
+> Dati per identificarmi: [NOME], [EMAIL], [NUMERO O CODICE CLIENTE]. Se vi serve una conferma della mia identità, posso darla rispondendo da questo indirizzo.
 >
 > Attendo conferma entro un mese.
 >

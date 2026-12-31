@@ -38,6 +38,10 @@ La skill non contiene dati personali e non invia nulla agli autori. I tuoi dati 
 - I contatti sono stati controllati il 31/12/2026 e possono cambiare. Quelli non verificati sono segnalati.
 - Non è consulenza legale.
 
+## Stato
+
+Provate su un caso reale: domande iniziali, ricerche, controllo dei contatti, preparazione dei testi. Da provare: invio, link di conferma, moduli web, registro e scadenze.
+
 ## Contribuire
 
 Mancano soprattutto destinatari italiani. Apri una issue o una pull request con nome, contatto privacy, link all'informativa e data del controllo. Non inserire dati personali.
