@@ -35,6 +35,15 @@ L'utente lancia la skill, dice cosa vuole togliere, approva i testi. Al resto pe
 | Email indesiderate | Passo 3 |
 | Tutto | Passi 1, 2, 3 in quest'ordine |
 
+**Se ha scelto le telefonate, chiedi subito: che tipo di chiamate ricevi?** Si può scegliere più di una voce. La risposta decide l'ordine del Passo 1.
+
+| Chiamate | Ordine |
+|---|---|
+| Luce, gas, telefonia, internet | Registro delle Opposizioni e fornitori. Broker solo se l'utente li vuole |
+| Proposte per l'azienda: software, pubblicità, finanziamenti | Broker (gruppo A), poi Registro |
+| Trading, finti corrieri, "Amazon", voci registrate, numeri inesistenti | Blocco e filtro antispam. Nessuna richiesta: spiega perché non servirebbe |
+| Non lo so, o misto | Registro e fornitori, poi diario delle chiamate per capirlo |
+
 **Se c'è un connettore email, prima di fare altre domande cerca nella posta:** fornitori attivi, iscrizione al Registro delle Opposizioni, richieste privacy già inviate e risposte non viste. Dillo all'utente prima di farlo.
 
 - Ricerche strette: per mittente o dominio (fornitore, `registrodelleopposizioni.it`), con un periodo.
@@ -57,11 +66,11 @@ Se l'elenco dei fornitori è incompleto, parti con quelli noti e segna gli altri
 
 ## Passo 1. Telefonate
 
-Leggi `references/telefonate.md`. In breve:
+Leggi `references/telefonate.md`. Segui l'ordine scelto in base al tipo di chiamate, e non passare ai broker finché Registro e fornitori non sono fatti o esclusi dall'utente, salvo chiamate rivolte all'azienda. In breve:
 1. Iscrizione o rinnovo al Registro delle Opposizioni
 2. Revoca dei consensi marketing ai fornitori con contratto attivo o in chiusura, che il Registro non copre. Spiega subito che **il contratto resta**: si tolgono solo pubblicità e cessione dei dati
 3. Uscita dagli elenchi telefonici tramite l'operatore
-4. Richieste ai broker che vendono numeri: gruppo A di `references/destinatari.md`
+4. Richieste ai broker di contatti professionali: gruppo A di `references/destinatari.md`. Di' prima che per luce e gas incidono poco
 5. Diario delle chiamate, per risalire a chi ha fornito il numero
 
 ## Passo 2. Dati visibili

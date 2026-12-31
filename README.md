@@ -18,7 +18,7 @@ Dopo il primo invio, un controllo automatico ogni lunedì legge le risposte, agg
 2. Caricala tra le skill nelle impostazioni di Claude.
 3. Scrivi: *"Voglio togliere i miei dati"*.
 
-Claude chiede cosa vuoi togliere, cerca, prepara le richieste e le invia dopo il tuo ok. I moduli web li compila lui e li invii tu. Poi controlla le risposte nella posta e tiene il registro delle scadenze.
+Claude chiede cosa vuoi togliere e che tipo di chiamate ricevi, poi parte da quello che serve di più: cerca, prepara le richieste e le invia dopo il tuo ok. I moduli web li compila lui e li invii tu. Poi controlla le risposte nella posta e tiene il registro delle scadenze.
 
 | Serve | Per cosa | Se manca |
 |---|---|---|

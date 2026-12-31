@@ -4,7 +4,7 @@ Contatti letti sulle informative o sulle fonti indicate il **31/12/2026**. Ricon
 
 ## Gruppo A. Banche dati di contatti con numeri di telefono
 
-Contatti soprattutto professionali: priorità alta per chi ha un'attività o un profilo LinkedIn.
+Contatti soprattutto professionali: utili se le chiamate sono proposte per l'azienda, o se l'utente ha un'attività o un profilo LinkedIn e vuole verificare. Per luce, gas e telefonia incidono poco: prima Registro e fornitori.
 
 | Destinatario | Canale | Note |
 |---|---|---|

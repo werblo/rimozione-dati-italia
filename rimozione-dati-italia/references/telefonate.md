@@ -1,5 +1,17 @@
 # Telefonate commerciali
 
+## 0. Da dove arrivano
+
+| Tipo | Origine probabile | Cosa serve di più |
+|---|---|---|
+| Luce, gas, telefonia, internet | Consensi dati a fornitori, comparatori, concorsi; liste vendute ai call center | Registro, revoca ai fornitori, diario |
+| Proposte per l'azienda | Archivi di contatti professionali, elenchi di imprese, LinkedIn, sito aziendale | Broker del gruppo A |
+| Truffe e numeri falsi | Liste illegali, numeri generati a caso | Blocco e filtro antispam |
+
+Sono indicazioni, non certezze: solo il diario e le risposte dicono da dove arriva il numero.
+
+**Chiamate sospette:** attiva il filtro antispam del telefono e blocca il numero. Non richiamare, non premere tasti, non dare dati e non confermare nulla. Se il numero è usato anche per lavoro, non bloccare tutti gli sconosciuti: si perderebbero i clienti nuovi. Se l'utente ha già dato dati o denaro, digli di contattare subito la banca e la Polizia Postale.
+
 ## 1. Registro Pubblico delle Opposizioni (gratuito)
 
 - Sito: https://registrodelleopposizioni.it/cittadino/
