@@ -9,7 +9,7 @@ Contatti soprattutto professionali: priorità alta per chi ha un'attività o un 
 | Destinatario | Canale | Note |
 |---|---|---|
 | Apollo.io | privacy@apollo.io, https://www.apollo.io/company/privacy-center, https://www.apollo.io/privacy-policy/remove | DPO: dpo@apollo.io. Rappresentante UE: apollo@lionheartsquared.eu |
-| Lusha | https://www.lusha.com/privacy-center/request-removal/ | Accesso: https://www.lusha.com/privacy-center/request-access-data/. Modulo di accesso: obbligatori paese, email e cellulare, poi CAPTCHA e codice via **SMS**. Compili tu, invia l'utente. Avvisalo che i dati della richiesta restano archiviati 7 anni. Privacy@lusha.com è indicata solo per i clienti |
+| Lusha | https://www.lusha.com/privacy-center/request-removal/ | Accesso: https://www.lusha.com/privacy-center/request-access-data/. Modulo di accesso: obbligatori paese, email e cellulare, poi CAPTCHA e codice via **SMS**. Compili tu, invia l'utente. Il primo SMS può non arrivare: usare "Resend Code". Risponde con un'email che porta al suo portale, anche da OneTrust. Avvisa l'utente che i dati della richiesta restano archiviati 7 anni. Privacy@lusha.com è indicata solo per i clienti |
 | Kaspr | privacy@kaspr.io, https://kaspr.privacy.saymine.io/kaspr | |
 | Cognism | privacy@cognism.com, https://cognism.privacy.saymine.io/cognism | Informativa in italiano |
 | RocketReach | Accesso: privacy@rocketreach.co. Cancellazione: https://rocketreach.co/remove-profile | Prima l'accesso, poi il modulo |

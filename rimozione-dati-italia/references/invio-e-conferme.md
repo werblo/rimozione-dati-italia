@@ -25,7 +25,7 @@ Quando un destinatario ha solo un modulo, proponi: "Lo compilo io e lo invii tu"
 - cosa deve fare: CAPTCHA, nome esatto del pulsante, codice via SMS. Il codice va nella pagina, **mai in chat**
 - di non ricaricare la pagina, e come riaprire il riquadro del browser se è chiuso
 - cosa hai letto nel modulo che può fargli cambiare idea, per esempio i tempi di conservazione
-- di scrivere "inviato" quando ha finito
+- di **lasciare la pagina aperta** e scrivere "inviato" quando ha finito. Il primo invio spesso non basta: dopo può comparire la richiesta del codice
 
 Se i moduli sono più di uno, preparane fino a cinque e consegnali insieme. Se l'utente non può vedere la pagina aperta da te, dagli link e valori da inserire nel suo browser. Un passaggio che fallisce due volte va nel registro con il motivo: poi si usa l'email.
 
@@ -33,6 +33,13 @@ Se i moduli sono più di uno, preparane fino a cinque e consegnali insieme. Se l
 1. Guarda la pagina, se è ancora aperta, e cerca il messaggio di conferma. Se non c'è più, chiedi se ha inserito l'eventuale codice: senza, la richiesta può non essere valida.
 2. Segna data e stato Inviata nel registro.
 3. Fai subito il controllo delle email, qui sotto.
+
+**Se il codice SMS non arriva**
+1. Guarda la pagina: se chiede il codice, l'invio è partito ma non è ancora valido.
+2. Fai rileggere all'utente il numero inserito, e fagli controllare gli SMS in spam.
+3. Chiedi un nuovo codice una volta ("Resend Code" o simile), appena il pulsante si sblocca.
+4. Se non arriva nemmeno il secondo, non insistere: passa all'email, spiegando che il codice non è mai arrivato. È un testo nuovo, quindi serve l'ok.
+5. La richiesta è valida solo quando la pagina mostra la conferma finale.
 
 ## Controllo delle email
 
